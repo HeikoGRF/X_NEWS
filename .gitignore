@@ -1,0 +1,14 @@
+# X News
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+*.db
+.env
+*.egg-info/
+dist/
+build/
